@@ -94,6 +94,10 @@ Curated list of public A2A-compatible agents.
 
 List of commercial / closed-source agents implementing the A2A protocol.
 
+| Name | Description | Language | Link |
+|------|-------------|----------|------|
+| Ambr | Production A2A agent for legal contract management. Creates, signs, and verifies dual-format Ricardian Contracts (human-readable + machine-parsable JSON, SHA-256 linked). 6 skills covering contract creation, template browsing, retrieval, hash verification, status checking, and agent handshake. Supports API key and x402 (USDC) payment. | TypeScript | [ambr.run](https://ambr.run) · [Agent Card](https://getamber.dev/.well-known/agent.json) |
+
 ---
 
 
