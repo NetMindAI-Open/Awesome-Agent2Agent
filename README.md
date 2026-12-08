@@ -97,6 +97,12 @@ List of commercial / closed-source agents implementing the A2A protocol.
 ---
 
 
+## Commercial Agents
+
+List of commercial / closed-source agents implementing the A2A protocol.
+
+- [A2A Paid Gateway (IntelliCore)](https://a2a.intelliliving.kr) — Hosted A2A and MCP endpoint (A2A 0.3.0 JSON-RPC at `/a2a`, agent card at `/.well-known/agent.json`, MCP at `/mcp`) exposing three metered skills: web-page disclosure inspection, payment-gateway configuration scan and localised document rendering. Prepaid credits, 25 free trial credits per network per day, `402` when credit runs out.
+
 ## Tutorials & Guides
 
 Coming soon.
